@@ -1,0 +1,9 @@
+{
+  "domain": "synthetic 001 only",
+  "seed": 2026,
+  "held_out_sessions": 2,
+  "horizon_ms": 50,
+  "persistence_accuracy": 0.9080267558528428,
+  "mlp_accuracy": 0.9401477146042363,
+  "onnx_max_logit_delta": 5.7220458984375e-06
+}

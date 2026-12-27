@@ -1,0 +1,187 @@
+{
+  "default": {
+    "chain_error_mm": 0.00019371509552001953,
+    "final_root": [
+      2.0000109672546387,
+      0.0,
+      -1.2799991369247437
+    ],
+    "final_yaw": 1.5707980394363403,
+    "ground_max_mm": -0.0,
+    "pause_straddles": true,
+    "seated": true,
+    "settings": {
+      "articulate": true,
+      "dynamics": true,
+      "height": 0.054999999701976776,
+      "lift": 0.03200000151991844,
+      "lock": true,
+      "memory": true,
+      "scale": 1.0,
+      "stride": 0.3199999928474426
+    },
+    "sill_overlap_ticks": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "slip_p95_mm": 0.0,
+    "steps": [
+      14,
+      15,
+      20,
+      15
+    ],
+    "supported_min": 2
+  },
+  "experiment": "001",
+  "high_sill": {
+    "chain_error_mm": 0.00019371509552001953,
+    "final_root": [
+      2.0000109672546387,
+      0.0,
+      -1.2799991369247437
+    ],
+    "final_yaw": 1.5707980394363403,
+    "ground_max_mm": -0.0,
+    "pause_straddles": true,
+    "seated": true,
+    "settings": {
+      "articulate": true,
+      "dynamics": true,
+      "height": 0.08500000089406967,
+      "lift": 0.03200000151991844,
+      "lock": true,
+      "memory": true,
+      "scale": 1.0,
+      "stride": 0.3199999928474426
+    },
+    "sill_overlap_ticks": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "slip_p95_mm": 0.0,
+    "steps": [
+      14,
+      15,
+      20,
+      15
+    ],
+    "supported_min": 2
+  },
+  "hz": 120,
+  "lock_off": {
+    "chain_error_mm": 0.00017136335372924805,
+    "final_root": [
+      2.0000109672546387,
+      0.0,
+      -1.2799991369247437
+    ],
+    "final_yaw": 1.5707980394363403,
+    "ground_max_mm": -0.0,
+    "pause_straddles": true,
+    "seated": true,
+    "settings": {
+      "articulate": true,
+      "dynamics": true,
+      "height": 0.054999999701976776,
+      "lift": 0.03200000151991844,
+      "lock": false,
+      "memory": true,
+      "scale": 1.0,
+      "stride": 0.3199999928474426
+    },
+    "sill_overlap_ticks": [
+      6,
+      15,
+      22,
+      0
+    ],
+    "slip_p95_mm": 238.0631103515625,
+    "steps": [
+      13,
+      13,
+      18,
+      14
+    ],
+    "supported_min": 2
+  },
+  "low_sill": {
+    "chain_error_mm": 0.00019371509552001953,
+    "final_root": [
+      2.0000109672546387,
+      0.0,
+      -1.2799991369247437
+    ],
+    "final_yaw": 1.5707980394363403,
+    "ground_max_mm": -0.0,
+    "pause_straddles": true,
+    "seated": true,
+    "settings": {
+      "articulate": true,
+      "dynamics": true,
+      "height": 0.03500000014901161,
+      "lift": 0.03200000151991844,
+      "lock": true,
+      "memory": true,
+      "scale": 1.0,
+      "stride": 0.3199999928474426
+    },
+    "sill_overlap_ticks": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "slip_p95_mm": 0.0,
+    "steps": [
+      14,
+      15,
+      20,
+      15
+    ],
+    "supported_min": 2
+  },
+  "memory_off": {
+    "chain_error_mm": 0.00019371509552001953,
+    "final_root": [
+      2.0000109672546387,
+      0.0,
+      -1.2799991369247437
+    ],
+    "final_yaw": 1.5707980394363403,
+    "ground_max_mm": -0.0,
+    "pause_straddles": true,
+    "seated": true,
+    "settings": {
+      "articulate": true,
+      "dynamics": true,
+      "height": 0.054999999701976776,
+      "lift": 0.03200000151991844,
+      "lock": true,
+      "memory": false,
+      "scale": 1.0,
+      "stride": 0.3199999928474426
+    },
+    "sill_overlap_ticks": [
+      0,
+      0,
+      33,
+      4
+    ],
+    "slip_p95_mm": 0.0,
+    "steps": [
+      14,
+      15,
+      20,
+      15
+    ],
+    "supported_min": 2
+  },
+  "p95_ns": 3000,
+  "step_plus_pose_samples": 36000,
+  "ticks": 1800
+}
