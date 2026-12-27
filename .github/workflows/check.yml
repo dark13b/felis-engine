@@ -1,0 +1,21 @@
+name: Research preview checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  engine:
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: cargo fmt --all --check
+      - run: cargo test --locked --release -p felis-core
+      - run: cargo build --locked --release -p felis-cli -p felis-ffi -p felis-python
+      - run: |
+          Copy-Item target/release/felis.dll target/release/felis.pyd
+          $env:PYTHONPATH=(Resolve-Path target/release).Path
+          python tests/interop.py
+      - run: cargo check --locked -p felis-studio

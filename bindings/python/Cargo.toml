@@ -1,0 +1,15 @@
+[package]
+name="felis-python"
+version.workspace=true
+edition.workspace=true
+license.workspace=true
+
+[lib]
+name="felis"
+crate-type=["cdylib"]
+test=false
+doctest=false
+
+[dependencies]
+felis-core.workspace=true
+pyo3={version="0.24.2",features=["extension-module","abi3-py312"]}

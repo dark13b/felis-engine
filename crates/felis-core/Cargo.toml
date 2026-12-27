@@ -1,0 +1,11 @@
+[package]
+name="felis-core"
+version.workspace=true
+edition.workspace=true
+license.workspace=true
+
+[dependencies]
+glam.workspace=true
+serde.workspace=true
+serde_json.workspace=true
+rapier3d={version="0.23",features=["enhanced-determinism"]}

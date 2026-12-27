@@ -1,0 +1,9 @@
+[package]
+name="felis-cli"
+edition.workspace=true
+version.workspace=true
+license.workspace=true
+
+[dependencies]
+felis-core.workspace=true
+serde_json.workspace=true

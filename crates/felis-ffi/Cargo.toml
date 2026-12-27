@@ -1,0 +1,11 @@
+[package]
+name="felis-ffi"
+edition.workspace=true
+version.workspace=true
+license.workspace=true
+[lib]
+name="felis_ffi"
+crate-type=["cdylib"]
+
+[dependencies]
+felis-core.workspace=true
