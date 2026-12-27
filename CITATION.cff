@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the software version used in your experiment."
+title: "Felis Engine"
+type: software
+authors:
+  - name: "Felis Engine contributors"
+version: 0.1.0
+license: Apache-2.0
+repository-code: "https://github.com/dark13b/felis-engine"
+keywords:
+  - feline locomotion
+  - procedural animation
+  - inverse kinematics
+
